@@ -1,0 +1,2 @@
+Try the new ERODE-python integration online!
+* [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/andrea-vandin/erode-python/blob/main/erodePython.ipynb)
